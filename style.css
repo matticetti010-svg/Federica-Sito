@@ -1,0 +1,124 @@
+/* style.css */
+
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+/* --- TOP BAR --- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #1b1b1b, #292929);
+  box-shadow: 0 0 15px rgba(255, 0, 150, 0.3);
+  position: relative;
+  z-index: 10;
+}
+
+#datetime {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.logo {
+  height: 40px;
+  color:rgba(255, 0, 150, 0.3);
+  display: flex;
+  left: 50px;
+  
+}
+
+.menu-icon {
+  font-size: 2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-icon:hover {
+  transform: scale(1.1);
+  color: #ff4fa7;
+}
+
+/* --- MENU A TENDINA --- */
+#menu.hidden {
+  display: none;
+}
+
+#menu {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 0, 150, 0.5);
+  overflow: hidden;
+}
+
+#menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#menu li a {
+  display: block;
+  padding: 1rem 2rem;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#menu li a:hover {
+  background: rgba(255, 0, 150, 0.3);
+}
+
+/* --- FORM CONTAINER --- */
+.container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 0, 150, 0.3);
+}
+
+label {
+  display: block;
+  margin: 1rem 0 0.3rem;
+  font-size: 1.1rem;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 1rem;
+}
+
+button {
+  margin-top: 2rem;
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff0077, #ff4fa7);
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px rgba(255, 0, 150, 0.6);
+}
